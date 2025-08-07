@@ -3,7 +3,7 @@ from qdrant_client.models import VectorParams, Distance, PointStruct
 
 client = QdrantClient(host="localhost", port=6333)
 
-COLLECTION_NAME = "ctf_docs"
+COLLECTION_NAME = "docs"
 
 def setup_collection(dim):
     client.recreate_collection(
